@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>VIBER TEAM | Official Website</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👕</text></svg>">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <!--Start the CSS-->
+    
+    
+</head>
+<body>
+    <nav>
+        <div class="logo">VIBER TEAM</div>
+        <ul class="nav-links">
+            <li><a onclick="showSection('home')" id="l-home" class="active" data-key="nav-home">الرئيسية</a></li>
+            <li><a onclick="showSection('services')" id="l-services" data-key="nav-services">خدماتنا</a></li>
+            <li><a onclick="showSection('products')" id="l-products" data-key="nav-products">المنتجات</a></li>
+            <li><a onclick="showSection('jobs')" id="l-jobs" data-key="nav-jobs">الوظائف</a></li>
+            <li><a onclick="showSection('about')" id="l-about" data-key="nav-about">من نحن</a></li>
+            <li><a onclick="showSection('settings')" id="l-settings" data-key="nav-settings">الإعدادات</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="page-section active">
+        <div style="text-align: center;">
+            <h1 style="font-size: 3rem;" data-key="home-title">مرحباً بكم في <span>VIBER TEAM</span></h1>
+            <p style="margin: 20px 0; color: var(--muted);" data-key="home-desc">منصات تجارة إلكترونية احترافية واستراتيجيات نمو رقمي.</p>
+        </div>
+        <h2 style="margin-top: 50px;" data-key="featured-products">منتجات مختارة</h2>
+        <div id="featured-list" class="grid"></div>
+        <div style="text-align: center; margin-top: 30px;">
+            <button class="btn" onclick="showSection('products')" data-key="view-all">عرض كل المنتجات</button>
+        </div>
+    </section>
+
+
+
+    <section id="services" class="page-section">
+    <h2 style="text-align: center;" data-key="nav-services">Our Services</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>🛒 Online Store</h3>
+            <p>
+                Professional design and development of e-commerce stores with secure online payments,
+                product management, and full compatibility with all devices to increase sales.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🚀 Digital Growth</h3>
+            <p>
+                Comprehensive digital marketing strategies to boost online presence,
+                improve SEO, and manage advertising campaigns professionally.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>💹 Management</h3>
+            <p>
+                Smart digital management solutions to monitor performance,
+                organize operations, and analyze data for better decision-making.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>👷 Worker Recruitment</h3>
+            <p>
+                Recruitment of qualified and skilled workers across various industries,
+                ensuring efficiency, reliability, and fast hiring processes.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🎓 Worker Training</h3>
+            <p>
+                Specialized training programs designed to enhance workers’ skills,
+                improve productivity, and develop professional capabilities.
+            </p>
+        </div>
+    </div>
+</section>
+
+
+    <section id="products" class="page-section">
+        <h2 style="text-align: center; font-size: 2rem;" data-key="nav-products">كل المنتجات</h2>
+        <div id="products-list" class="grid"></div>
+    </section>
+
+    <section id="jobs" class="page-section">
+        <h2 style="text-align: center; font-size: 2rem;" data-key="nav-jobs">الوظائف</h2>
+        <div id="jobs-list" class="grid"></div>
+    </section>
+
+    <section id="about" class="page-section">
+        <div class="about-wrap">
+            <div style="text-align: center; margin-bottom: 40px;">
+                <h1 style="color: var(--accent); margin-bottom: 10px;">VIPER TEAM</h1>
+                <h3 data-key="about-slogan">Power. Style. Identity.</h3>
+            </div>
+            
+            <p data-key="about-p1">VIPER TEAM is a modern clothing brand built for people who believe that fashion is more than just clothes — it is an identity, a lifestyle, and a statement. We create designs that combine strength, confidence, and bold style.</p>
+            
+            <h2 data-key="about-who-title">Who We Are</h2>
+            <p data-key="about-who-p">Founded with a passion for creativity and quality, VIPER TEAM specializes in producing high-quality apparel that fits modern trends while maintaining comfort and durability. Our team works hard to deliver clothing that speaks to ambition, energy, and individuality.</p>
+            
+            <h2 data-key="about-vision-title">Our Vision</h2>
+            <p data-key="about-vision-p">Our vision is to become a leading clothing brand recognized for innovation, premium quality, and unique designs. We aim to inspire confidence and empower people through fashion that reflects their true personality.</p>
+            
+            <h2 data-key="about-mission-title">Our Mission</h2>
+            <p data-key="about-mission-p">Our mission is to provide stylish, comfortable, and affordable clothing while maintaining high standards of quality. We are committed to continuous improvement, customer satisfaction, and building a strong community around the VIPER TEAM brand.</p>
+            
+            <h2 data-key="about-why-title">Why Choose VIPER TEAM</h2>
+            <ul data-key="about-why-list">
+                <li>Modern and bold designs</li>
+                <li>High-quality fabrics and materials</li>
+                <li>Attention to detail in every piece</li>
+                <li>Clothing that represents power and confidence</li>
+            </ul>
+
+            <div class="contact-us">
+                <div class="contact">
+                    <h2 data-key="contact-title">Contact Us</h2>
+                    <p data-key="contact-p">We are ready to communicate with you and serve you from 8 am to 6 pm</p>
+                    <form>
+                        <input type="text" placeholder="your name">
+                        <input type="email" placeholder="your email">
+                        <textarea rows="4" placeholder="your message"></textarea>
+                        <button type="button" class="btn" style="width: 100%;">send message</button>
+                    </form>
+                    <div class="social">
+                        <a href="http://wa.me/201014765923"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href=https://www.facebook.com/Hamoaboelshoa/about"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://github.com/2mohamed-shawky"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/mohamed-shawky-anter-174438377/"><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3451.123456789!2d31.2357!3d30.0444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzDCsDAyJzQwLjAiTiAzMcKwMTQnMDguNSJF!5e0!3m2!1sen!2seg!4v1234567890" loading="lazy"></iframe>
+                </div>
+            </div>
+            
+            <p style="text-align: center; margin-top: 50px; font-weight: bold; font-style: italic;" data-key="about-footer">VIPER TEAM is not just a brand — its a mindset. Join the team. Wear the power.</p>
+        </div>
+    </section>
+
+    <section id="settings" class="page-section">
+        <div class="settings-container">
+            <h2 style="margin-bottom: 20px;" data-key="nav-settings">الإعدادات</h2>
+             
+             <!--اللغات-->
+             
+            <div style="margin-bottom: 25px;">
+                <label style="display: block; margin-bottom: 10px;" data-key="select-lang">🌐 Language</label>
+                <select id="lang-selector" onchange="changeLanguage(this.value)">
+                    <option value="ar">Arabic</option>
+                    <option value="en">English</option>
+                    <option value="fr">Français</option>
+                </select>
+                
+                <!--البلاد-->
+                
+                <label style="display: block; margin-bottom: 10px;">🌍 Country</label>
+                <select id="Country">
+                    <option value="Egypt">Egypt</option>
+                    <option value="Saudi Arabia">Saudi Arabia</option>
+                    <option value="France">France</option>
+                    <option value="England">England</option>
+                </select>
+            </div>
+
+            <div class="login-wrapper">
+    <div class="auth-container" id="authCont">
+        <div class="curved-shape"></div>
+
+        <!-- Login -->
+        <div class="form-box Login">
+            <h2 data-key="login-h">Login</h2>
+            <form action="#">
+                <div class="input-box">
+                    <input type="text" required>
+                    <label>Username</label>
+                    <i class='bx bx-user-circle'></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" required>
+                    <label>Password</label>
+                    <i class='bx bx-lock'></i>
+                </div>
+                <button class="btn" type="submit" style="width: 100%;">Login</button>
+            </form>
+            <p style="margin-top:15px;font-size:14px">
+                Don't have an account?
+                <a href="#" onclick="document.getElementById('authCont').classList.add('active')" style="color:var(--accent)">
+                    Register
+                </a>
+            </p>
+        </div>
+
+        <!-- Register -->
+        <div class="form-box Register">
+            <h2 data-key="register-h">Register</h2>
+            <form action="#">
+                <div class="input-box">
+                    <input type="text" required>
+                    <label>Username</label>
+                    <i class='bx bx-user-circle'></i>
+                </div>
+                <div class="input-box">
+                    <input type="email" required>
+                    <label>Email</label>
+                    <i class='bx bx-envelope'></i>
+                </div>
+                <div class="input-box">
+                    <input type="password" required>
+                    <label>Password</label>
+                    <i class='bx bx-lock'></i>
+                </div>
+                <button class="btn" type="submit" style="width: 100%;">Register</button>
+            </form>
+            <p style="margin-top:15px;font-size:14px">
+                Already have an account?
+                <a href="#" onclick="document.getElementById('authCont').classList.remove('active')" style="color:var(--accent)">
+                    Login
+                </a>
+            </p>
+        </div>
+    </div>
+</div>
+
+<p style="margin-top: 30px; color: #888; font-size: 0.8rem;">
+    Designed by Marwan Rasheid
+</p>
+
+    </section>
+
+    <div id="job-overlay">
+        <div class="job-detail-content">
+            <div id="job-detail-body"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="logo" style="font-size: 1.2rem;">VIBER TEAM</div>
+        <div class="footer-copy">All Rights Reserved 2026</div>
+    </footer>
+
+             <!--Start the JS-->
+<script src="script.js"></script>
+    
+</body>
+</html>
